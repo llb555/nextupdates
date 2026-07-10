@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-26T00:49:48.317Z",
+  "siteName": "Nextupdates Games",
+  "siteDomain": "nextupdates.org",
+  "guideCtaHeading": "Try it on Nextupdates Games today",
+  "topic": {
+    "date": "2026-06-26",
+    "category": "guides",
+    "slug": "nextupdates-editors-choice-how-we-pick-2026-06",
+    "titleHint": "How Editor's Choice Articles Get Picked on Nextupdates Games",
+    "angle": "Editorial standards: on-theme guides, family-safe tone, and catalog tie-ins readers can try instantly.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Speed every day",
+    "Street basketball",
+    "Challenge memory",
+    "fastest brain",
+    "Car Go Go Go",
+    "Dynamic vision",
+    "Let yourself have a villa",
+    "Candy crushed world",
+    "Teddy threw grenades",
+    "Ninja Assault"
+  ],
+  "usedPhotoIdCount": 31,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-06-26 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/nextupdates-editors-choice-how-we-pick-2026-06.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=nextupdates-editors-choice-how-we-pick-2026-06"
+  ]
+}

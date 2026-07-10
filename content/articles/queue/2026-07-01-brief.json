@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-07-01T01:12:56.296Z",
+  "siteName": "Nextupdates Games",
+  "siteDomain": "nextupdates.org",
+  "guideCtaHeading": "Try it on Nextupdates Games today",
+  "topic": {
+    "date": "2026-07-01",
+    "category": "guides",
+    "slug": "nextupdates-leisure-evening-calm-2026-07",
+    "titleHint": "Leisure Picks for Calm Evening Play on Nextupdates Games",
+    "angle": "Happy jumping frog, Break Pinata, and Romance in Rome; low-stimulation titles before sleep.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Racing racing",
+    "Jump the ladder",
+    "Chuck Chicken Magic Egg",
+    "Grove's Laboratory",
+    "Cool running adventure",
+    "Crazy Block",
+    "Excellent cut the chef",
+    "Teddy threw grenades",
+    "Fun Mahjong",
+    "Hit Pikachu"
+  ],
+  "usedPhotoIdCount": 33,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-07-01 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/nextupdates-leisure-evening-calm-2026-07.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=nextupdates-leisure-evening-calm-2026-07"
+  ]
+}

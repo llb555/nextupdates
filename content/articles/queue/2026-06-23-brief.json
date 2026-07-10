@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-23T10:15:02.797Z",
+  "siteName": "Nextupdates Games",
+  "siteDomain": "nextupdates.org",
+  "guideCtaHeading": "Try it on Nextupdates Games today",
+  "topic": {
+    "date": "2026-06-23",
+    "category": "guides",
+    "slug": "nextupdates-agile-reflex-picks-2026-06",
+    "titleHint": "Agile Browser Picks for Quick Reflex Sessions on Nextupdates Games",
+    "angle": "Build wooden tower, Slide the arrow, and together Dress up the world; one-more-try habits.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Car Go Go Go",
+    "Pirate legend",
+    "Let yourself have a villa",
+    "Bubble Dragon",
+    "Swooop",
+    "generation of boxing king",
+    "Pull out bandages",
+    "Excellent cut the chef",
+    "Aircraft War",
+    "Farm Lnvaders"
+  ],
+  "usedPhotoIdCount": 30,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-06-23 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/nextupdates-agile-reflex-picks-2026-06.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=nextupdates-agile-reflex-picks-2026-06"
+  ]
+}

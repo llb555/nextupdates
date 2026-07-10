@@ -1,0 +1,12 @@
+node_modules
+dist
+release/
+.playwright-browsers/
+.DS_Store
+*.local
+data/game-stats.json
+public/ads.txt
+.env
+.env.*
+!.env.example
+.claude/

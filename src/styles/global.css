@@ -1,0 +1,207 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  /* Neo-arcade editorial — ink + paper + teal/coral (no magenta) */
+  --ink: #0b1020;
+  --ink-soft: #141c30;
+  --ink-muted: #1e293b;
+  --paper: #f3efe6;
+  --paper-bright: #faf8f4;
+  --paper-warm: #e8e2d6;
+
+  --bg: var(--paper);
+  --bg-surface: var(--paper-bright);
+  --header-bg: var(--ink);
+  --header-border: rgba(255, 255, 255, 0.06);
+  --bg-elevated: var(--paper-bright);
+  --bg-card: var(--ink-muted);
+  --bg-card-footer: var(--ink-soft);
+  --bg-subtle: rgba(11, 16, 32, 0.05);
+  --bg-muted: var(--paper-warm);
+  --surface-hover: rgba(11, 16, 32, 0.07);
+  --text: var(--ink);
+  --text-on-dark: #f8fafc;
+  --text-secondary: rgba(11, 16, 32, 0.78);
+  --text-muted: rgba(11, 16, 32, 0.52);
+  --text-faint: rgba(11, 16, 32, 0.36);
+  --accent: #0d9488;
+  --accent-light: #14b8a6;
+  --accent-secondary: #e85d4c;
+  --accent-rgb: 13, 148, 136;
+  --accent-secondary-rgb: 232, 93, 76;
+  --accent-soft: rgba(13, 148, 136, 0.12);
+  --category-icon-color: var(--accent);
+  --star: #f59e0b;
+  --star-empty: #cbd5e1;
+  --progress-fill: linear-gradient(90deg, #0d9488, #14b8a6);
+  --border: rgba(11, 16, 32, 0.1);
+  --border-subtle: rgba(11, 16, 32, 0.06);
+  --border-strong: rgba(11, 16, 32, 0.18);
+  --shadow-sm: 0 2px 8px rgba(11, 16, 32, 0.06);
+  --shadow-md: 0 12px 32px rgba(11, 16, 32, 0.12);
+  --shadow-inset: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --font-serif: 'Newsreader', Georgia, serif;
+  --font-display: 'Syne', system-ui, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --max-width: 1320px;
+  --header-h-mobile: 56px;
+  --header-h-desktop: 64px;
+  --page-pad-x: 28px;
+  --section-gap: 40px;
+  --touch-target-min: 44px;
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+  --ease-fluid: cubic-bezier(0.16, 1, 0.3, 1);
+  --shadow-diffuse: 0 20px 40px -15px rgba(11, 16, 32, 0.08);
+}
+
+html,
+body,
+#app {
+  min-height: 100%;
+}
+
+html {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+  max-width: 100%;
+  line-height: 1.55;
+  background-image:
+    radial-gradient(ellipse 120% 80% at 50% -20%, rgba(var(--accent-rgb), 0.04) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 100% 50%, rgba(var(--accent-secondary-rgb), 0.03) 0%, transparent 45%);
+}
+
+#app {
+  overflow-x: clip;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+.serif-title,
+.font-editorial {
+  font-family: var(--font-serif);
+  font-weight: 500;
+}
+
+.font-display {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.font-label {
+  font-family: var(--font-mono);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.truncate {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.page-content {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--page-pad-x) 64px;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.surface-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.surface-dark {
+  background: var(--ink-soft);
+  color: var(--text-on-dark);
+  border-radius: var(--radius-xl);
+}
+
+/* Critical shell — prerender first paint */
+.header-pc {
+  display: none;
+}
+
+.header-mobile {
+  display: block;
+}
+
+.hero-mosaic {
+  display: block;
+}
+
+.hero-carousel-legacy,
+.trending-mobile,
+.hero-desktop-aside {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  .header-pc {
+    display: flex;
+  }
+
+  .header-mobile {
+    display: none;
+  }
+
+  .games-page,
+  .articles-page,
+  .search-page,
+  .article-detail-page,
+  .legal-page,
+  .not-found-page {
+    padding-top: var(--header-h-desktop);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --page-pad-x: 16px;
+  }
+}

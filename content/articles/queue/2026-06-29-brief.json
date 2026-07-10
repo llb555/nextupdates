@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-29T01:28:53.716Z",
+  "siteName": "Nextupdates Games",
+  "siteDomain": "nextupdates.org",
+  "guideCtaHeading": "Try it on Nextupdates Games today",
+  "topic": {
+    "date": "2026-06-29",
+    "category": "industry",
+    "slug": "nextupdates-game-cdn-split-2026-06",
+    "titleHint": "Main Site vs Game CDN: How Nextupdates Games Keeps Loads Fast",
+    "angle": "Portal on nextupdates.org with embeds on games.nextupdates.org; practical expectations for first load.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Adorable water thief",
+    "Jump the ladder",
+    "Frantic tree planting",
+    "Romance in Rome",
+    "Pick up the money",
+    "Evolutionary history2048",
+    "Golf Garden",
+    "Confectionery Cupid",
+    "Hit Pikachu",
+    "Go to travel together"
+  ],
+  "usedPhotoIdCount": 32,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-06-29 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/nextupdates-game-cdn-split-2026-06.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=nextupdates-game-cdn-split-2026-06"
+  ]
+}

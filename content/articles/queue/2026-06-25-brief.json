@@ -1,0 +1,37 @@
+{
+  "generatedAt": "2026-06-25T00:47:12.428Z",
+  "siteName": "Nextupdates Games",
+  "siteDomain": "nextupdates.org",
+  "guideCtaHeading": "Try it on Nextupdates Games today",
+  "topic": {
+    "date": "2026-06-25",
+    "category": "reviews",
+    "slug": "nextupdates-food-lover-big-battle-2026-06",
+    "titleHint": "food lover Big battle: Chaotic Kitchen Fun in a Browser Tab",
+    "angle": "Short editorial on trending title; session length and replay hooks on Nextupdates Games.",
+    "featured": false
+  },
+  "sampleGames": [
+    "Car Go Go Go",
+    "Arithmetical elimination",
+    "New eggs fly high",
+    "Pet Rescue Saga",
+    "Jump the ladder",
+    "Warcraft Castle",
+    "Succeed In Escaping",
+    "Go to travel together",
+    "Evolutionary history2048",
+    "Two-color ball"
+  ],
+  "usedPhotoIdCount": 30,
+  "instructions": [
+    "Write a unique article (not a template swap).",
+    "Cite only game names from sampleGames when mentioning catalog titles.",
+    "Run humanizer skill on full draft before register.",
+    "One family-safe cover (Pexels/Unsplash); photo ID must not be in usedPhotoIdCount list.",
+    "No gore, violence, porn, weapons, gambling, or shock imagery in text or images.",
+    "publishedAt and updatedAt must be 2026-06-25 (no future dates; not more than 400 days in the past).",
+    "Save humanized JSON to content/articles/queue/nextupdates-food-lover-big-battle-2026-06.json",
+    "Then: node scripts/article-pipeline/daily-article.mjs register --slug=nextupdates-food-lover-big-battle-2026-06"
+  ]
+}
